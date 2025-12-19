@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.DS_Store
+temp_*/
+*.mp4
+*.png
+.gemini/
+.env
+venv/
+.idea/
+.vscode/
